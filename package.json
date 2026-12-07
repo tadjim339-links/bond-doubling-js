@@ -1,0 +1,1 @@
+{"name":"bond-doubling-js","version":"1.0.0","description":"Rate implied by the Series EE 20-year doubling guarantee","main":"index.js","scripts":{"test":"node test.js"},"license":"MIT"}
